@@ -115,14 +115,14 @@
 		"iconv-lite": "^0.7.3"
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.11",
-		"@types/vscode": "^1.146.0",
+		"@types/node": "^26.6.12",
+		"@types/vscode": "^1.150.0",
 		"@vscode/vsce": "^4.1.1",
-		"jsdom": "^31.0.1",
+		"jsdom": "^31.1.0",
 		"ts-loader": "^9.6.2",
 		"typescript": "^7.0.2",
 		"webpack": "^5.113.0",
-		"webpack-cli": "^7.3.1",
+		"webpack-cli": "^7.3.3",
 		"yauzl": "^3.4.0",
 		"yazl": "^3.3.1"
 	},
